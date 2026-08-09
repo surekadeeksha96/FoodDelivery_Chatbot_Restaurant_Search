@@ -148,7 +148,7 @@ df_business = load_businesses()
 df_reviews = load_reviews()
 
 result = run_pipeline(
-    "Find me a Chola Bhatura place with 4+ rating within 2km",
+    "Find me a Pizza place with 4+ rating within 2km",
     df_business, df_reviews,
     user_lat=28.6139, user_lon=77.2090,
 )
